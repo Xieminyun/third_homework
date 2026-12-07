@@ -1,0 +1,32 @@
+# Keil工程相关
+*.uvoptx
+*.uvopt
+*.uvguix.*
+*.uvgui.*
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.obj
+*.o
+*.lnp
+*.plg
+*.rte
+*.scvd
+*.dbg
+*.__i
+*._i
+
+# CubeMX缓存
+.mxproject/
+
+# 系统垃圾文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# VSCode本地配置（可选，不想上传自己的配置就保留）
+.vscode/
